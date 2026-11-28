@@ -1,0 +1,16 @@
+CineA;4
+Rapido y Compilado;120;TE
+El Senor de los Objetos;178;7
+Null Pointer: La Venganza;110;14
+Toy Story-tegy;95;TE
+CineB;3
+Avatar: El Camino del Bytecode;190;7
+Spider-Man: A traves del Stack;140;TE
+Jurassic Main;125;7
+CineC;3
+Interestelar Heredado;169;7
+Oppen-Singleton;180;14
+Dune: Parte Polimorfica;166;14
+CineD;2
+El Padrino del Patron;175;18
+Titanic: El Hundimiento del Deadline;195;14
