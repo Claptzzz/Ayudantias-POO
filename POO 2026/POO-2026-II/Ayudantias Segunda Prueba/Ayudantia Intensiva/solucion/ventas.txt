@@ -1,0 +1,5 @@
+CineHuaso;Rapido y Compilado;2;Efectivo
+CineCostero;Jurassic Main;3;Debito
+CineRain;El Padrino del Patron;1;Credito
+CineLagoon;Oppen-Singleton;4;Debito
+CineYork;Null Pointer: La Venganza;2;Credito

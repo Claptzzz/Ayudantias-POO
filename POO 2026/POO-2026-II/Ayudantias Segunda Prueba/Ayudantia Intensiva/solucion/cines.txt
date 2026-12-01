@@ -1,0 +1,13 @@
+Rancagua;1
+CineA;CineHuaso;6;si
+La Serena;3
+CineB;CineCostero;5;1000
+CineA;CinePirata;4;no
+CineB;CineFaro;3;1500
+Vallenar;2
+CineC;CineHuasquino;3;180
+CineA;CineYork;5;si
+Puerto Montt;3
+CineC;CineLagoon;4;250
+CineD;CineRain;2;18;si
+CineD;CineVolcan;3;40;no
